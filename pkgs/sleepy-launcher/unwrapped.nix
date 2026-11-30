@@ -22,13 +22,13 @@
 }:
 rustPlatform.buildRustPackage (self: {
   pname = "sleepy-launcher";
-  version = "1.9.3";
+  version = "1.9.4";
 
   src = fetchFromGitHub {
     owner = "an-anime-team";
     repo = self.pname;
     rev = self.version;
-    sha256 = "sha256-Y245aGuWsHIqqFtde51N0TqneKSo/k69W5Cc9RGVqxo=";
+    sha256 = "sha256-ew+R3b0pi3LBikISTL0aLQyMhb6FCJxZAugATQdmCVI=";
     fetchSubmodules = true;
   };
 
@@ -37,7 +37,7 @@ rustPlatform.buildRustPackage (self: {
     cp ${customIcon} assets/images/icon.png
   '';
 
-  cargoHash = "sha256-t1ar99CrgbxqJO43OjcMMjctxDPoAa0yr0u5fR3S2NU=";
+  cargoHash = "sha256-gfkR8VMf8oxX+I+69fvgOKU9RBNfxHAqMpNn5Gz3jWo=";
 
   nativeBuildInputs = [
     cmake

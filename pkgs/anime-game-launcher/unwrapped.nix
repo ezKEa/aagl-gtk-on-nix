@@ -19,13 +19,13 @@
 }:
 rustPlatform.buildRustPackage (self: {
   pname = "anime-game-launcher";
-  version = "3.19.8";
+  version = "3.19.9";
 
   src = fetchFromGitHub {
     owner = "an-anime-team";
     repo = "an-anime-game-launcher";
     rev = self.version;
-    hash = "sha256-QQzQ5xl4UBKLtmjBnGpVQV5hUFKc4IqWZcK+p2gadcI=";
+    hash = "sha256-M9SnOPmpqVeXkHKwj7tj7RCx2ahgT5qfJzO0jyl0qeA=";
     fetchSubmodules = true;
   };
 
@@ -34,7 +34,7 @@ rustPlatform.buildRustPackage (self: {
     cp ${customIcon} assets/images/icon.png
   '';
 
-  cargoHash = "sha256-7q+R9caeS72miOfh/uRmvyi2fWr4ys/5tLLHmvJuPjY=";
+  cargoHash = "sha256-w8NsltHkU8wiM25Or4ZsuNgb0zu0IoOfm6cVxyWLmJE=";
 
   nativeBuildInputs = [
     cmake

@@ -20,13 +20,13 @@
 }:
 rustPlatform.buildRustPackage (self: {
   pname = "anime-games-launcher";
-  version = "2.3.0";
+  version = "2.3.1";
 
   src = fetchFromGitHub {
     owner = "an-anime-team";
     repo = "anime-games-launcher";
     rev = "v${self.version}";
-    sha256 = "sha256-/Nja2GJda2cdKW+17HmeWpsXIiShtjQ7G/SglphfOqY=";
+    sha256 = "sha256-XudgtzgEEkqhmg4t1BUaz61V5nltkcPVSEXVoTXGp9Y=";
     fetchSubmodules = true;
   };
 
@@ -38,7 +38,7 @@ rustPlatform.buildRustPackage (self: {
   # Tests require network access. Skipping.
   doCheck = false;
 
-  cargoHash = "sha256-sC6d9v/JBJPQJyj/M3S0/5u/t//9DtdtwXgXpr3Srfw=";
+  cargoHash = "sha256-UNaiuTpiwBtBa8/qI14aahyXHO3PTmvVSDVjgtBjVfk=";
 
   nativeBuildInputs = [
     glib

@@ -5,7 +5,7 @@
 }:
 with lib; let
   cfg = config.aagl;
-  aaglReleaseBranch = "26.11";
+  aaglReleaseBranch = "27.05";
 in
 {
   options.aagl = {
